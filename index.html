@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CyberBytes is the personal playground of an independent developer making websites and apps for fun."
+    />
+    <meta name="theme-color" content="#111214" />
+    <title>CyberBytes — Built for fun</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="CyberBytes home">
+          <span class="brand-mark">&lt;/&gt;</span>
+          <span>CyberBytes</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero container">
+        <div class="hero-copy">
+          <div class="eyebrow reveal">
+            <span class="status-dot"></span>
+            Personal projects, made in freetime
+          </div>
+          <h1 class="reveal">
+            I make <span class="outlined">Apps</span> & <span class="outlined">Websites</span><br />
+            in my <em>Freetime.</em>
+          </h1>
+          <p class="hero-intro reveal">
+            Hey, I&apos;m CyberBytes. I build websites and apps
+            to explore ideas, learn something new, and enjoy the process.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="button button-primary" href="#work">
+              See what I&apos;ve made
+              <span class="button-arrow">↓</span>
+            </a>
+            <a class="text-link" href="#about">
+              A bit about me <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-label="Abstract developer workspace illustration">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="code-card">
+            <div class="code-card-top">
+              <span></span><span></span><span></span>
+              <small>app.ts</small>
+            </div>
+            <pre><code><span class="pink">const</span> <span class="blue">idea</span> = {
+  name: <span class="lime">'CyberBytes'</span>,
+  type: <span class="lime">'digital'</span>,
+  ambition: <span class="orange">Infinity</span>
+};
+
+<span class="pink">await</span> <span class="blue">build</span>(idea);</code></pre>
+          </div>
+          <div class="floating-badge badge-top">
+            <span>01</span>
+            <small>Curiosity</small>
+          </div>
+          <div class="floating-badge badge-bottom">
+            <span>02</span>
+            <small>For fun</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="work-section container" id="work">
+        <div class="section-heading">
+          <p><span>01</span> Things I&apos;ve made</p>
+          <h2>A collection of<br />curious <em>little builds.</em></h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-large">
+            <a href="projects/first-project/" aria-label="View first project">
+              <div class="project-visual monolith">
+                <div class="browser-frame">
+                  <div class="browser-bar"><i></i><i></i><i></i></div>
+                  <div class="monolith-ui">
+                    <span class="mini-logo">M</span>
+                    <div class="monolith-lines">
+                      <b></b><b></b><b></b>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>First project</h3>
+                  <p>Website · Personal project</p>
+                </div>
+                <span class="project-year">WEB</span>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project">
+            <a href="projects/second-project/" aria-label="View second project">
+              <div class="project-visual forma">
+                <div class="forma-card forma-card-back">F</div>
+                <div class="forma-card forma-card-front">ORMA</div>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>Second project</h3>
+                  <p>App · Personal project</p>
+                </div>
+                <span class="project-year">APP</span>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project">
+            <a href="projects/third-project/" aria-label="View third project">
+              <div class="project-visual pulse">
+                <div class="pulse-ring ring-one"></div>
+                <div class="pulse-ring ring-two"></div>
+                <div class="pulse-core">PULSE</div>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>Third project</h3>
+                  <p>Experiment · Personal project</p>
+                </div>
+                <span class="project-year">PLAY</span>
+                <span class="project-arrow">↗</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section container" id="about">
+        <div class="about-label"><span>02</span> About</div>
+        <div class="about-copy">
+          <h2>One person.<br /><em>Many side quests.</em></h2>
+          <p>
+            CyberBytes is my personal corner of the internet. I&apos;m an
+            individual developer who makes web and app projects as a hobby —
+            no clients, no services, just things I enjoy building.
+          </p>
+          <p class="about-note">Currently tinkering with whatever sparks my curiosity.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#top"><span class="brand-mark">&lt;/&gt;</span><span>CyberBytes</span></a>
+        <p>© <span id="year"></span> CyberBytes. Made for fun.</p>
+        <span class="footer-note">Follow on </span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
