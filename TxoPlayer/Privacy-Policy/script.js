@@ -19,7 +19,7 @@ function applyTheme(theme) {
   themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
   themeLabel.textContent = `${isDark ? "Light" : "Dark"} mode`;
   themeIcon.textContent = isDark ? "☀" : "☾";
-  themeColor.setAttribute("content", isDark ? "#111719" : "#f5f6f8");
+  themeColor.setAttribute("content", isDark ? "#11111b" : "#f5f6f8");
 }
 
 applyTheme(savedTheme === "light" || savedTheme === "dark" ? savedTheme : null);
