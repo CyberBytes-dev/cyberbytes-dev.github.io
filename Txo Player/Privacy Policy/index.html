@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Privacy Policy for TxoPlayer, a local-first video and music player by CyberBytes."
+    />
+    <meta name="theme-color" content="#f5f6f8" />
+    <title>TxoPlayer — Privacy Policy | CyberBytes</title>
+    <link rel="stylesheet" href="/Txo%20Player/Privacy%20Policy/styles.css" />
+    <script src="/Txo%20Player/Privacy%20Policy/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to policy</a>
+    <header class="site-header">
+      <a class="wordmark" href="https://cyberbytes-dev.github.io" aria-label="CyberBytes home">
+        <span class="wordmark-icon" aria-hidden="true">cb</span>
+        <span>CyberBytes</span>
+      </a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+        <span class="theme-label">Dark mode</span>
+      </button>
+    </header>
+
+    <main id="main-content">
+      <section class="page-heading" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>App privacy</p>
+        <h1 id="page-title">TxoPlayer <span>Privacy Policy</span></h1>
+        <p class="lede">
+          Your media stays on your device. This policy explains what TxoPlayer does with data,
+          including the limited data handled by optional third-party services.
+        </p>
+        <div class="policy-meta">
+          <span><strong>Developer</strong> CyberBytes</span>
+          <span><strong>Effective Date</strong> December 17, 2026</span>
+          <span><strong>Last Updated</strong> December 17, 2026</span>
+        </div>
+      </section>
+
+      <div class="policy-layout">
+        <aside class="contents" aria-label="Policy contents">
+          <p class="contents-title">On this page</p>
+          <nav aria-label="Table of contents">
+            <ol>
+              <li><a href="#overview">Overview</a></li>
+              <li><a href="#features">App features &amp; data</a></li>
+              <li><a href="#advertising">Advertising &amp; SDKs</a></li>
+              <li><a href="#third-parties">Third-party services</a></li>
+              <li><a href="#permissions">Permissions</a></li>
+              <li><a href="#retention">Retention, security &amp; deletion</a></li>
+              <li><a href="#children">Children’s privacy</a></li>
+              <li><a href="#changes">Policy changes</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ol>
+          </nav>
+          <div class="local-note">
+            <span class="local-note-icon" aria-hidden="true">⌂</span>
+            <p><strong>Local-first by design</strong><br />Your personal media is not uploaded to us.</p>
+          </div>
+        </aside>
+
+        <article class="policy-content">
+          <section class="policy-section" id="overview">
+            <div class="section-heading">
+              <span class="section-number">01</span>
+              <h2>Overview &amp; no account policy</h2>
+            </div>
+            <p>
+              TxoPlayer is a local video and music player developed by CyberBytes. The app does
+              <strong>not require an account, sign-in, or server-side login</strong>. CyberBytes
+              does not operate backend servers that store your media or personal information.
+            </p>
+            <p>
+              Most player features process information directly on your device. Some optional
+              features connect to third-party services, as described below.
+            </p>
+          </section>
+
+          <section class="policy-section" id="features">
+            <div class="section-heading">
+              <span class="section-number">02</span>
+              <h2>App features &amp; how they handle data</h2>
+            </div>
+            <p>
+              TxoPlayer is designed for local-first processing. Here is how data is handled by
+              individual features:
+            </p>
+            <div class="feature-list">
+              <div class="feature-item">
+                <h3>Video &amp; music playback</h3>
+                <p>
+                  Local media files are accessed and decoded directly on your device. This includes
+                  software FFmpeg audio decoding through ExoPlayer/Media3. Your media files are
+                  never uploaded to CyberBytes servers.
+                </p>
+              </div>
+              <div class="feature-item">
+                <h3>Lyrics: LRCLIB &amp; local files</h3>
+                <p>
+                  You can optionally look up synced lyrics using the public LRCLIB API. The lookup
+                  sends only the song, artist, and album metadata needed to find lyrics. You can
+                  also save fetched lyrics locally or select your own local .lrc or .ttml files.
+                </p>
+              </div>
+              <div class="feature-item">
+                <h3>Floating Lyrics overlay</h3>
+                <p>
+                  With your permission, synced lyrics can appear over other apps using Android’s
+                  display-over-other-apps permission (<code>SYSTEM_ALERT_WINDOW</code>). TxoPlayer
+                  does not read, record, or transmit what is displayed on your screen.
+                </p>
+              </div>
+              <div class="feature-item">
+                <h3>PiP, popup &amp; background playback</h3>
+                <p>
+                  Playback can continue in Picture-in-Picture, popup windows, or the background
+                  through foreground media services. Playback history is not uploaded.
+                </p>
+              </div>
+              <div class="feature-item">
+                <h3>Private Folder &amp; biometrics</h3>
+                <p>
+                  You can protect personal videos in an on-device Private Folder with a PIN you
+                  create and a security question for recovery. Optional fingerprint verification,
+                  when available on your device, is handled strictly by Android’s BiometricPrompt
+                  API. TxoPlayer never reads, stores, or transmits raw fingerprint or other
+                  biometric data. Your PIN and security answer are stored locally on your device.
+                </p>
+              </div>
+              <div class="feature-item">
+                <h3>Equalizer &amp; lyric editing</h3>
+                <p>
+                  Audio effects, equalizer presets, and edits to local .lrc and .ttml lyric files
+                  are processed and saved on your device. These edits are not uploaded to a cloud
+                  service.
+                </p>
+              </div>
+              <div class="feature-item">
+                <h3>Themes &amp; optional rewarded ads</h3>
+                <p>
+                  You can customize the app with themes. Some themes can be unlocked by optionally
+                  watching a rewarded advertisement; see
+                  <a href="#advertising">Advertising &amp; third-party SDK data collection</a>.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section class="policy-section" id="advertising">
+            <div class="section-heading">
+              <span class="section-number">03</span>
+              <h2>Advertising &amp; third-party SDK data</h2>
+            </div>
+            <p>
+              TxoPlayer integrates the Google Mobile Ads SDK
+              (<code>ads-mobile-sdk</code>) to serve rewarded ads for unlocking themes. CyberBytes
+              does not directly collect personal data through its own servers, but the Google
+              Mobile Ads SDK may automatically collect and share data for Advertising or Marketing,
+              Analytics, and Fraud Prevention, Security, and Compliance.
+            </p>
+            <ul class="data-list">
+              <li><strong>Approximate location</strong>, derived from your IP address.</li>
+              <li>
+                <strong>App interactions</strong>, such as ad impressions, taps, rewarded ad
+                completions, and app launches.
+              </li>
+              <li>
+                <strong>Crash logs and diagnostics</strong>, including performance and stability
+                data.
+              </li>
+              <li>
+                <strong>Device or other IDs</strong>, such as the Android Advertising ID or App Set
+                ID.
+              </li>
+            </ul>
+            <p>
+              Data sent by the SDK is encrypted in transit via HTTPS. Google handles this
+              information under its own practices. Read the
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+            </p>
+            <div class="callout">
+              <strong>Manage your Advertising ID</strong>
+              <p>
+                You can reset or delete your Android Advertising ID in your device settings. On
+                many devices, go to <em>Settings → Privacy → Ads</em> (or
+                <em>Settings → Google → Ads</em>) and choose the reset or delete option. Menu names
+                vary by Android version and device.
+              </p>
+            </div>
+          </section>
+
+          <section class="policy-section" id="third-parties">
+            <div class="section-heading">
+              <span class="section-number">04</span>
+              <h2>Third-party services</h2>
+            </div>
+            <p>
+              Optional lyrics lookup uses <strong>LRCLIB</strong>; rewarded theme advertisements
+              use <strong>Google Mobile Ads</strong>. Each service operates under its own privacy
+              practices and policies. Please review their policies before using those optional
+              features.
+            </p>
+          </section>
+
+          <section class="policy-section" id="permissions">
+            <div class="section-heading">
+              <span class="section-number">05</span>
+              <h2>Permissions used</h2>
+            </div>
+            <p>
+              TxoPlayer requests permissions as needed to provide its features. Availability and
+              exact permission names can vary by Android version.
+            </p>
+            <div class="table-wrap" role="region" aria-label="Permissions and their purposes" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Permission</th>
+                    <th scope="col">Why it is used</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Storage / Media</th>
+                    <td>Browse, play, and manage local videos and music, and edit or save .lrc/.ttml files.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Internet &amp; network state</th>
+                    <td>Optionally fetch LRCLIB lyrics, support network streaming, and load rewarded ads.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Display over other apps / Overlay</th>
+                    <td>Display Floating Lyrics over other apps, when you enable the feature.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Biometric / Fingerprint</th>
+                    <td>Optionally unlock the Private Folder using Android’s biometric prompt.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Foreground service &amp; notifications</th>
+                    <td>Support background playback controls and Floating Lyrics.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Advertising ID</th>
+                    <td>Allow the Google Mobile Ads SDK to serve and measure rewarded ads.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="policy-section" id="retention">
+            <div class="section-heading">
+              <span class="section-number">06</span>
+              <h2>Data retention, security &amp; deletion</h2>
+            </div>
+            <p>
+              Your user media, Private Folder contents, PIN and security question, equalizer
+              settings, and edited lyrics stay locally on your device. They are removed when you
+              delete them, clear TxoPlayer’s app data, or uninstall the app. Make any backups you
+              need before clearing data or uninstalling.
+            </p>
+            <p>
+              TxoPlayer has no accounts or server-side databases, so there is no account deletion
+              request to make. To manage ad-related identifiers, reset or delete your Advertising
+              ID through your Android device settings as described above.
+            </p>
+          </section>
+
+          <section class="policy-section" id="children">
+            <div class="section-heading">
+              <span class="section-number">07</span>
+              <h2>Children’s privacy</h2>
+            </div>
+            <p>
+              TxoPlayer is intended for users aged 13 and older. It does not knowingly collect
+              personal information from children under 13.
+            </p>
+          </section>
+
+          <section class="policy-section" id="changes">
+            <div class="section-heading">
+              <span class="section-number">08</span>
+              <h2>Changes to this policy</h2>
+            </div>
+            <p>
+              This policy may be updated as TxoPlayer’s features change or are added. When it is
+              updated, the “Last Updated” date at the top of this page will be revised. Please
+              check this page periodically for changes.
+            </p>
+          </section>
+
+          <section class="policy-section contact-section" id="contact">
+            <div class="section-heading">
+              <span class="section-number">09</span>
+              <h2>Contact</h2>
+            </div>
+            <p>
+              Questions about this policy or TxoPlayer? Contact CyberBytes at
+              <!-- Replace this placeholder with your real support email before publishing. -->
+              <a href="mailto:cyberbytes.dev@example.com">cyberbytes.dev@example.com</a>.
+            </p>
+            <p>
+              <a href="https://cyberbytes-dev.github.io">cyberbytes-dev.github.io</a>
+            </p>
+          </section>
+
+          <footer class="article-footer">
+            <span class="footer-mark" aria-hidden="true">cb</span>
+            <p>Made with care by CyberBytes.</p>
+            <a href="#main-content">Back to top ↑</a>
+          </footer>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>
