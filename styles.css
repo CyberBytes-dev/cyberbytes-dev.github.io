@@ -448,6 +448,42 @@ button:focus-visible {
   height: 560px;
 }
 
+.txo-project {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 72% 20%, rgba(192, 73, 255, 0.24), transparent 45%),
+    #17151e;
+}
+
+.project-cover {
+  width: min(86%, 1060px);
+  max-height: 88%;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+  transition: transform 0.5s;
+}
+
+.project a:hover .project-cover {
+  transform: scale(1.02);
+}
+
+.project-cover-label {
+  position: absolute;
+  right: 24px;
+  bottom: 22px;
+  padding: 10px 14px;
+  border: 1px solid rgba(49, 229, 226, 0.35);
+  border-radius: 999px;
+  color: #31e5e2;
+  background: rgba(17, 16, 25, 0.85);
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+
 .project a:hover .project-visual {
   transform: scale(0.985);
 }
